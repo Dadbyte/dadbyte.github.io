@@ -140,8 +140,15 @@
     line-height: 1.22;
     letter-spacing: -.01em;
     max-width: 17.5em;
+    margin: 0 auto 14px;
+  }
+  .hero .lede {
+    color: var(--stone);
+    font-size: 17px;
+    max-width: 30em;
     margin: 0 auto 30px;
   }
+  .privacy .end-cta { margin: 40px auto 0; }
   .cta {
     display: inline-block;
     font-family: var(--body);
@@ -395,7 +402,7 @@
 
   /* ---------- Motion ---------- */
   @media (prefers-reduced-motion: no-preference) {
-    .hero .mark, .hero .wordmark, .hero .sub, .hero h1, .hero .cta, .hero .trust, .hero .phone {
+    .hero .mark, .hero .wordmark, .hero .sub, .hero h1, .hero .lede, .hero .cta, .hero .trust, .hero .phone {
       opacity: 0;
       transform: translateY(14px);
       animation: rise .7s cubic-bezier(.2, .7, .3, 1) forwards;
@@ -403,6 +410,7 @@
     .hero .wordmark { animation-delay: .08s; }
     .hero .sub      { animation-delay: .16s; }
     .hero h1        { animation-delay: .24s; }
+    .hero .lede     { animation-delay: .28s; }
     .hero .cta      { animation-delay: .32s; }
     .hero .trust    { animation-delay: .38s; }
     .hero .phone    { animation-delay: .46s; }
@@ -429,10 +437,11 @@
 
 <header class="hero">
   <div class="wrap">
-    <img class="mark" src="./assets/ovenwise-mark.png" alt="" width="108" height="108">
+    <img class="mark" src="./assets/ovenwise-mark-216.png" alt="" width="108" height="108">
     <div class="wordmark" role="img" aria-label="Ovenwise">Oven<span class="wise">wise</span></div>
     <p class="sub">Sourdough scheduling for Android</p>
-    <h1>Tell it when you want to bake. It plans every step and reminds you on&nbsp;time.</h1>
+    <h1>Sourdough, scheduled around your&nbsp;sleep.</h1>
+    <p class="lede">Tell it when you want to bake. It plans every step backward and reminds you on&nbsp;time.</p>
 
     <a class="cta" href="https://play.google.com/store/apps/details?id=com.ovenwise.app&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dlaunch">Get it on Google Play</a>
 
@@ -600,13 +609,14 @@
     <p>The only internet Ovenwise ever touches is the optional ZIP-to-altitude lookup you trigger
        yourself.</p>
     <a class="plink" href="./privacy.html">Read the privacy policy &#8594;</a>
+    <p class="end-cta"><a class="cta" href="https://play.google.com/store/apps/details?id=com.ovenwise.app&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dlaunch">Get it on Google Play</a></p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <p class="made">
-      <img src="./assets/ovenwise-mark.png" alt="" width="40" height="40">
+      <img src="./assets/ovenwise-mark-216.png" alt="" width="40" height="40">
       <span>Made by Dadbyte, for everyone who wants fresh bread on Saturday morning without
         setting a 2 a.m. alarm.</span>
     </p>
