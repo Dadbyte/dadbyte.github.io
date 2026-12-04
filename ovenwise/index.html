@@ -64,7 +64,7 @@
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  html, body { max-width: 100%; overflow-x: clip; }
+  html, body { max-width: 100%; }
   body {
     margin: 0;
     background: var(--char);
@@ -430,6 +430,21 @@
   @media (max-width: 420px) {
     .tl li { grid-template-columns: 1fr; gap: 0; }
     .tl .t { font-size: 12px; }
+  }
+  /* Large text (200% zoom): overflow-x:clip on html/body HID clipped text so it could not be
+     scrolled to; the clip now sits only on the hero, whose glow is the one wide decoration. */
+  .hero { overflow-x: clip; }
+  .hero .phone { max-width: 100%; }
+  .plan-grid > * { min-width: 0; }
+  /* 375px phone at 200% text = 188 CSS px */
+  @media (max-width: 300px) {
+    .wordmark { font-size: 30px; }
+    .timeline { padding: 18px 14px 22px; }
+    .timeline-title .tt-half { white-space: normal; }
+    .hero h1 { font-size: 23px; }
+    .tl .asleep { padding-left: 14px; }
+    .tl .asleep-box { padding: 10px; }
+    h2, h3, p, li { overflow-wrap: break-word; }
   }
 </style>
 </head>
